@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d20">
+  <meta name="description" content="A little birthday surprise made with love for Fatima.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>A Birthday Surprise for Fatima ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" id="sky" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="brand" href="#home">F<span>✦</span></a>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle light mode">☼</button>
+      <button class="icon-btn" id="musicToggle" aria-label="Toggle music">♫</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-inner">
+        <p class="overline"><span>✧</span> DECEMBER 3 · A DAY MADE FOR YOU <span>✧</span></p>
+        <p class="tiny-label">TO THE ONE AND ONLY</p>
+        <h1>Happy Birthday<br><em>Fatima</em><span class="hero-star">✦</span></h1>
+        <p class="hero-copy" id="typedMessage"></p>
+        <button class="btn btn-gold" id="openSurprise">Step into your surprise <span>↗</span></button>
+        <p class="hint">Made with a little love and a lot of sparkle</p>
+      </div>
+      <div class="balloon b1">🎈</div><div class="balloon b2">🎈</div><div class="balloon b3">🎈</div>
+      <div class="hero-bottom">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="countdown-section section" id="countdown">
+      <p class="eyebrow">THE WAIT IS ALMOST OVER</p>
+      <h2>A moment worth <em>celebrating</em></h2>
+      <div class="countdown" id="countdownDisplay">
+        <div><strong id="days">00</strong><span>DAYS</span></div>
+        <b>:</b><div><strong id="hours">00</strong><span>HOURS</span></div>
+        <b>:</b><div><strong id="minutes">00</strong><span>MINUTES</span></div>
+        <b>:</b><div><strong id="seconds">00</strong><span>SECONDS</span></div>
+      </div>
+      <p class="soft-text" id="countdownCaption">Counting down to your beautiful day.</p>
+    </section>
+
+    <section class="section message-section" id="message">
+      <div class="section-heading">
+        <p class="eyebrow">A NOTE FOR YOU</p><h2>Some people make life <em>brighter.</em></h2>
+      </div>
+      <article class="glass letter-card">
+        <div class="letter-mark">F.</div>
+        <p class="script">Dear Fatima,</p>
+        <p>Today is a little reminder of how special you are. I hope this new chapter brings you countless reasons to smile, the courage to chase every dream, and people who make you feel as loved as you deserve.</p>
+        <p>May your days be full of beautiful surprises, peaceful moments, big wins, and memories you'll want to keep forever. Keep being your wonderful self.</p>
+        <p class="script signoff">With lots of love, always ♡</p>
+      </article>
+    </section>
+
+    <section class="section cake-section" id="cake">
+      <p class="eyebrow">MAKE A WISH</p><h2>Your cake is <em>waiting.</em></h2>
+      <p class="soft-text">Tap the candles to blow them out, then make your wish.</p>
+      <div class="cake-wrap">
+        <div class="flames" id="flames">
+          <button class="flame" aria-label="Blow out candle 1">🕯️</button>
+          <button class="flame" aria-label="Blow out candle 2">🕯️</button>
+          <button class="flame" aria-label="Blow out candle 3">🕯️</button>
+        </div>
+        <div class="cake"><div class="icing"></div><div class="cake-decoration">✦ · ✧ · ✦</div></div>
+        <div class="cake-plate"></div>
+      </div>
+      <p class="cake-result" id="cakeResult">Three little wishes. All yours.</p>
+    </section>
+
+    <section class="section gallery-section" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">LITTLE MOMENTS, BIG MEMORIES</p><h2>A gallery of <em>good times.</em></h2>
+        <p class="soft-text">Replace these sample cards with your favourite photos.</p>
+      </div>
+      <div class="gallery">
+        <button class="photo-card photo-one" data-photo="images/memory-1.jpg"><span>01</span><b>A favourite moment</b></button>
+        <button class="photo-card photo-two" data-photo="images/memory-2.jpg"><span>02</span><b>That unforgettable day</b></button>
+        <button class="photo-card photo-three" data-photo="images/memory-3.jpg"><span>03</span><b>More reasons to smile</b></button>
+      </div>
+      <p class="tiny-note">Add your pictures in the <code>images</code> folder and name them memory-1.jpg, memory-2.jpg and memory-3.jpg.</p>
+    </section>
+
+    <section class="section surprise-section" id="surprise">
+      <p class="eyebrow">THERE'S MORE…</p><h2>A little box of <em>happiness.</em></h2>
+      <p class="soft-text">Go on. Open it.</p>
+      <button class="gift" id="giftButton" aria-label="Open your birthday gift"><span class="gift-bow">✧</span><span class="gift-lid"></span><span class="gift-box"><i></i></span></button>
+      <div class="gift-message glass" id="giftMessage" hidden>
+        <div class="big-heart">♡</div><h3>One more thing, Fatima…</h3>
+        <p>Never forget how much joy you bring into the world. I hope this year surprises you in the best possible ways. You deserve all the happiness coming your way.</p>
+        <button class="text-btn" id="showSecret">Read your secret note →</button>
+        <p class="secret-note" id="secretNote" hidden>Whatever this year brings, I hope you always find a reason to believe in yourself. The best chapters are still ahead. ✨</p>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <p class="eyebrow">JUST FOR FUN</p><h2>How well do you know <em>yourself?</em></h2>
+      <p class="soft-text">A tiny birthday quiz. Choose the answer that feels most like you!</p>
+      <div class="quiz-card glass">
+        <p class="quiz-count" id="quizCount">QUESTION 1 OF 3</p>
+        <h3 id="quizQuestion">Pick your perfect birthday vibe:</h3>
+        <div class="quiz-options" id="quizOptions"></div>
+        <p class="quiz-result" id="quizResult" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section wishes-section" id="wishes">
+      <p class="eyebrow">LEAVE A LITTLE LOVE</p><h2>The birthday <em>wishes wall.</em></h2>
+      <p class="soft-text">Add a wish to this page. On this demo, wishes are saved only in this browser.</p>
+      <form class="wish-form glass" id="wishForm">
+        <input id="wishName" maxlength="32" placeholder="Your name" required>
+        <textarea id="wishText" maxlength="220" placeholder="Write Fatima a birthday wish…" required></textarea>
+        <button class="btn btn-gold" type="submit">Add your wish ♡</button>
+      </form>
+      <div class="wishes-list" id="wishesList"></div>
+    </section>
+
+    <section class="finale" id="finale">
+      <div class="finale-stars">✦　✧　✦　✧　✦</div>
+      <p class="eyebrow">AND FINALLY…</p>
+      <h2>Today is all about you.<br><em>Happy Birthday, Fatima!</em></h2>
+      <p>May your year be filled with happiness, love, success, and unforgettable memories.</p>
+      <button class="btn btn-gold" id="celebrateButton">Celebrate again ✨</button>
+      <div class="share-row">
+        <button class="text-btn" id="whatsappShare">Share on WhatsApp ↗</button>
+        <button class="text-btn" id="copyLink">Copy page link ⧉</button>
+      </div>
+      <p class="footer-note">A little birthday universe, created just for you. ♡</p>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden><button id="closeLightbox" aria-label="Close">×</button><div class="lightbox-content"><img id="lightboxImage" alt="Birthday memory"><p id="lightboxCaption"></p></div></div>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+  <audio id="birthdayMusic" src="media/birthday-music.mpeg" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
